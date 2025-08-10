@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>เป่าเค้กให้ดับเทียน 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stage">
+    <h2>Happy birthday to Dad 🎂</h2>
+    <div class="cake-wrap" id="cakeWrap">
+      <div class="cake"></div>
+      <div class="plate"></div>
+
+      <div class="candles" id="candles">
+        <!-- เทียน 5 เล่ม -->
+        <div class="candle"><div class="wick"></div><div class="flame alive"></div></div>
+        <div class="candle"><div class="wick"></div><div class="flame alive"></div></div>
+        <div class="candle"><div class="wick"></div><div class="flame alive"></div></div>
+        <div class="candle"><div class="wick"></div><div class="flame alive"></div></div>
+        <div class="candle"><div class="wick"></div><div class="flame alive"></div></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="resetBtn">จุดเทียน</button>
+    <button><a href="hbd.html" class="button-class">Click Me</a></button>
+    </div>
+
+    <div class="status" id="status">สถานะ: รอเริ่ม (แตะที่หน้าเพื่อเริ่มไมค์)</div>
+  </div>
+
+  <!-- Overlay เริ่ม -->
+  <div id="startOverlay" aria-hidden="false">
+    <div id="startBadge">แตะที่หน้าเว็บเพื่อเริ่ม — เพื่อให้คุณเป่าเทียนได้ทันที</div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
